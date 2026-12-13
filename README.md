@@ -9,6 +9,7 @@ Instruction Tuning / Reinforcement Learning from Human Feedback (RLHF) Dataset i
 
 Lists of codebse to train your LLMs: 
  - [nichtdax/awesome-totally-open-chatgpt](https://github.com/nichtdax/awesome-totally-open-chatgpt): A codebase of totally open alternatives to ChatGPT
+- [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 
 Size: The number of instruction tuning pairs
 
